@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/USERNAME/REPOSITORY.git'
+                    url: 'https://github.com/jithinkalarikkal0592-boop/Jenkinsfile.git'
             }
         }
 
